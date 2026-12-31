@@ -1,0 +1,13 @@
+from_queue,to_queue,allowed,source_tag,note,max_donor_share
+OUTBOUND,INBOUND,1,assumed,"Protected queue, limited by service level and occupancy ceiling",0.5
+OUTBOUND,BO_SERVICING,1,assumed,,0.5
+OUTBOUND,BO_MANUAL,1,assumed,Trained subset only,0.5
+INBOUND,BO_SERVICING,1,assumed,,0.25
+INBOUND,BO_MANUAL,0,assumed,Needs back-office skills,0.25
+BO_SERVICING,INBOUND,1,assumed,,0.25
+BO_MANUAL,INBOUND,0,assumed,,0.25
+BO_SERVICING,BO_MANUAL,0,assumed,,0.25
+BO_MANUAL,BO_SERVICING,1,assumed,,0.25
+INBOUND,OUTBOUND,1,assumed,,0.25
+BO_SERVICING,OUTBOUND,1,assumed,,0.25
+BO_MANUAL,OUTBOUND,0,assumed,,0.25

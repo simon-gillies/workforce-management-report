@@ -1,0 +1,12 @@
+check,value,pass
+handle/base = occupancy x availability (max abs diff),1.1102230246251565e-16,True
+"bridge left side sums to actual required (max abs diff, h)",1.1368683772161603e-13,True
+"bridge right side sums to actual capacity (max abs diff, h)",1.7053025658242404e-13,True
+backlog stock-flow: prev open + incoming - closed = open (max abs diff),0.1000000000003638,True
+completions by age sum to closed (max abs diff),0.0500000000001819,True
+"% completed within SLA, reporting window (informational)",0.9556657505432649,True
+modelled FTE vs desks (informational),256.0,True
+mean daily service level (reporting window),0.7582459382593247,True
+share of days meeting target SL (reporting window),0.5454545454545454,True
+mean daily occupancy,0.7584292316440603,True
+mean availability,0.6361988890708198,True

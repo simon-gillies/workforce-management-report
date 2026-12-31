@@ -1,0 +1,947 @@
+date,bar_order,side,bar,bar_type,hours,favourable_when_positive
+2026-02-02,1,left,Forecast required,total,403.7168021680217,0
+2026-02-03,1,left,Forecast required,total,359.67039295392954,0
+2026-02-04,1,left,Forecast required,total,351.11280487804885,0
+2026-02-05,1,left,Forecast required,total,345.70138888888886,0
+2026-02-06,1,left,Forecast required,total,316.12737127371275,0
+2026-02-09,1,left,Forecast required,total,390.50868928312843,0
+2026-02-10,1,left,Forecast required,total,353.74738383596116,0
+2026-02-11,1,left,Forecast required,total,339.33383963416617,0
+2026-02-12,1,left,Forecast required,total,341.4601152466524,0
+2026-02-13,1,left,Forecast required,total,307.4876753132356,0
+2026-02-16,1,left,Forecast required,total,403.5906672712475,0
+2026-02-17,1,left,Forecast required,total,360.4476269301205,0
+2026-02-18,1,left,Forecast required,total,346.4255602728572,0
+2026-02-19,1,left,Forecast required,total,347.71023681533393,0
+2026-02-20,1,left,Forecast required,total,308.3972210956113,0
+2026-02-23,1,left,Forecast required,total,403.71601754753243,0
+2026-02-24,1,left,Forecast required,total,356.20796039238036,0
+2026-02-25,1,left,Forecast required,total,348.61334149884124,0
+2026-02-26,1,left,Forecast required,total,346.8113619954099,0
+2026-02-27,1,left,Forecast required,total,311.3360090873486,0
+2026-03-02,1,left,Forecast required,total,411.6220578496924,0
+2026-03-03,1,left,Forecast required,total,360.8815321762044,0
+2026-03-04,1,left,Forecast required,total,350.3528460223169,0
+2026-03-05,1,left,Forecast required,total,348.7324783081907,0
+2026-03-06,1,left,Forecast required,total,315.8642307502076,0
+2026-03-09,1,left,Forecast required,total,609.4247426792001,0
+2026-03-10,1,left,Forecast required,total,483.33758285929105,0
+2026-03-11,1,left,Forecast required,total,449.74670901998314,0
+2026-03-12,1,left,Forecast required,total,427.95547032622255,0
+2026-03-13,1,left,Forecast required,total,371.9881098947071,0
+2026-03-16,1,left,Forecast required,total,491.5589024710162,0
+2026-03-17,1,left,Forecast required,total,404.4221580004631,0
+2026-03-18,1,left,Forecast required,total,389.60861278595723,0
+2026-03-19,1,left,Forecast required,total,372.66240607684233,0
+2026-03-20,1,left,Forecast required,total,349.0609130041819,0
+2026-03-23,1,left,Forecast required,total,488.2637774289636,0
+2026-03-24,1,left,Forecast required,total,420.6047269383489,0
+2026-03-25,1,left,Forecast required,total,414.687433830571,0
+2026-03-26,1,left,Forecast required,total,408.40246004818965,0
+2026-03-27,1,left,Forecast required,total,389.0207581488853,0
+2026-03-30,1,left,Forecast required,total,547.1957761497177,0
+2026-03-31,1,left,Forecast required,total,470.75001716673836,0
+2026-04-01,1,left,Forecast required,total,465.3443670135198,0
+2026-04-02,1,left,Forecast required,total,450.51110068813813,0
+2026-04-07,1,left,Forecast required,total,451.4408644154957,0
+2026-04-08,1,left,Forecast required,total,371.5184452258272,0
+2026-04-09,1,left,Forecast required,total,350.85159326572216,0
+2026-04-10,1,left,Forecast required,total,334.0115509921809,0
+2026-04-13,1,left,Forecast required,total,463.63545819724834,0
+2026-04-14,1,left,Forecast required,total,399.0421094464557,0
+2026-04-15,1,left,Forecast required,total,374.9887509939466,0
+2026-04-16,1,left,Forecast required,total,356.79328398899077,0
+2026-04-17,1,left,Forecast required,total,342.76615935958927,0
+2026-04-20,1,left,Forecast required,total,463.8826429361503,0
+2026-04-21,1,left,Forecast required,total,405.691872666482,0
+2026-04-22,1,left,Forecast required,total,384.30313330422615,0
+2026-04-23,1,left,Forecast required,total,363.6929395274452,0
+2026-04-24,1,left,Forecast required,total,348.9587074129378,0
+2026-04-27,1,left,Forecast required,total,465.0774095933928,0
+2026-04-28,1,left,Forecast required,total,405.4478757070053,0
+2026-04-29,1,left,Forecast required,total,390.0987746271394,0
+2026-04-30,1,left,Forecast required,total,372.8543579913548,0
+2026-05-01,1,left,Forecast required,total,358.6178912515994,0
+2026-05-05,1,left,Forecast required,total,411.93988588321196,0
+2026-05-06,1,left,Forecast required,total,395.38393180860885,0
+2026-05-07,1,left,Forecast required,total,370.7448517959413,0
+2026-05-08,1,left,Forecast required,total,364.8742471579745,0
+2026-05-11,1,left,Forecast required,total,456.39975462171134,0
+2026-05-12,1,left,Forecast required,total,419.00839269200776,0
+2026-05-13,1,left,Forecast required,total,396.9174236737357,0
+2026-05-14,1,left,Forecast required,total,380.01664436692766,0
+2026-05-15,1,left,Forecast required,total,366.34627333469075,0
+2026-05-18,1,left,Forecast required,total,454.2194679612336,0
+2026-05-19,1,left,Forecast required,total,419.34135012982654,0
+2026-05-20,1,left,Forecast required,total,402.9530603384016,0
+2026-05-21,1,left,Forecast required,total,388.24914935696125,0
+2026-05-22,1,left,Forecast required,total,373.2898709214454,0
+2026-05-26,1,left,Forecast required,total,429.0543019980661,0
+2026-05-27,1,left,Forecast required,total,404.70743024936957,0
+2026-05-28,1,left,Forecast required,total,396.72080827741365,0
+2026-05-29,1,left,Forecast required,total,376.9045093247566,0
+2026-06-01,1,left,Forecast required,total,455.40090659654646,0
+2026-06-02,1,left,Forecast required,total,429.92844454105824,0
+2026-06-03,1,left,Forecast required,total,412.0528590208313,0
+2026-06-04,1,left,Forecast required,total,407.2620783345685,0
+2026-06-05,1,left,Forecast required,total,379.6712460907039,0
+2026-02-02,2,left,Volume,delta,-19.757960704607047,-1
+2026-02-03,2,left,Volume,delta,-16.86348238482385,-1
+2026-02-04,2,left,Volume,delta,-7.299119241192413,-1
+2026-02-05,2,left,Volume,delta,-7.299119241192413,-1
+2026-02-06,2,left,Volume,delta,-2.7686314363143634,-1
+2026-02-09,2,left,Volume,delta,20.4789873108163,-1
+2026-02-10,2,left,Volume,delta,30.38799112247244,-1
+2026-02-11,2,left,Volume,delta,6.707184238742668,-1
+2026-02-12,2,left,Volume,delta,4.952378019568405,-1
+2026-02-13,2,left,Volume,delta,-3.951648839366884,-1
+2026-02-16,2,left,Volume,delta,14.694773576787675,-1
+2026-02-17,2,left,Volume,delta,-10.523092872036582,-1
+2026-02-18,2,left,Volume,delta,3.136776170525689,-1
+2026-02-19,2,left,Volume,delta,-0.5130361295689178,-1
+2026-02-20,2,left,Volume,delta,-1.871342361017059,-1
+2026-02-23,2,left,Volume,delta,19.60651740848943,-1
+2026-02-24,2,left,Volume,delta,22.515986132757,-1
+2026-02-25,2,left,Volume,delta,10.953181910581145,-1
+2026-02-26,2,left,Volume,delta,18.307133542024225,-1
+2026-02-27,2,left,Volume,delta,21.049843529387537,-1
+2026-03-02,2,left,Volume,delta,34.13075666708796,-1
+2026-03-03,2,left,Volume,delta,4.672014237410624,-1
+2026-03-04,2,left,Volume,delta,14.692216123516513,-1
+2026-03-05,2,left,Volume,delta,17.77304221446913,-1
+2026-03-06,2,left,Volume,delta,10.185112536133287,-1
+2026-03-09,2,left,Volume,delta,37.496530487575576,-1
+2026-03-10,2,left,Volume,delta,34.303112615953026,-1
+2026-03-11,2,left,Volume,delta,19.08420753408237,-1
+2026-03-12,2,left,Volume,delta,-14.127461804602799,-1
+2026-03-13,2,left,Volume,delta,17.68876183014634,-1
+2026-03-16,2,left,Volume,delta,-0.2649913220868012,-1
+2026-03-17,2,left,Volume,delta,22.12682901141054,-1
+2026-03-18,2,left,Volume,delta,7.804967284053659,-1
+2026-03-19,2,left,Volume,delta,3.190602791753787,-1
+2026-03-20,2,left,Volume,delta,5.970110229693067,-1
+2026-03-23,2,left,Volume,delta,42.11902244452119,-1
+2026-03-24,2,left,Volume,delta,22.143750666128476,-1
+2026-03-25,2,left,Volume,delta,17.19901799297299,-1
+2026-03-26,2,left,Volume,delta,-7.515828179302306,-1
+2026-03-27,2,left,Volume,delta,24.584481441628963,-1
+2026-03-30,2,left,Volume,delta,19.420033581363715,-1
+2026-03-31,2,left,Volume,delta,19.67313504577414,-1
+2026-04-01,2,left,Volume,delta,1.9282225152493915,-1
+2026-04-02,2,left,Volume,delta,22.215570332098554,-1
+2026-04-07,2,left,Volume,delta,7.645061209407209,-1
+2026-04-08,2,left,Volume,delta,16.392359826400593,-1
+2026-04-09,2,left,Volume,delta,16.784760263336942,-1
+2026-04-10,2,left,Volume,delta,23.393318365369975,-1
+2026-04-13,2,left,Volume,delta,5.845781904980717,-1
+2026-04-14,2,left,Volume,delta,13.590838164685337,-1
+2026-04-15,2,left,Volume,delta,14.336338551962722,-1
+2026-04-16,2,left,Volume,delta,23.453544541933663,-1
+2026-04-17,2,left,Volume,delta,12.537167496693096,-1
+2026-04-20,2,left,Volume,delta,-1.1619659856457982,-1
+2026-04-21,2,left,Volume,delta,3.4028209263731015,-1
+2026-04-22,2,left,Volume,delta,9.56353573383143,-1
+2026-04-23,2,left,Volume,delta,22.31015633153279,-1
+2026-04-24,2,left,Volume,delta,33.4136127328443,-1
+2026-04-27,2,left,Volume,delta,3.956476316518984,-1
+2026-04-28,2,left,Volume,delta,21.83470454132433,-1
+2026-04-29,2,left,Volume,delta,0.6334829078063322,-1
+2026-04-30,2,left,Volume,delta,-6.338524085853032,-1
+2026-05-01,2,left,Volume,delta,13.553866208885,-1
+2026-05-05,2,left,Volume,delta,7.774816719865797,-1
+2026-05-06,2,left,Volume,delta,0.5090234075424639,-1
+2026-05-07,2,left,Volume,delta,9.487322561743929,-1
+2026-05-08,2,left,Volume,delta,-5.102266075537843,-1
+2026-05-11,2,left,Volume,delta,32.66279554132809,-1
+2026-05-12,2,left,Volume,delta,133.27495863938557,-1
+2026-05-13,2,left,Volume,delta,136.72733874622259,-1
+2026-05-14,2,left,Volume,delta,76.40282074657021,-1
+2026-05-15,2,left,Volume,delta,57.070269791594676,-1
+2026-05-18,2,left,Volume,delta,41.50541233810621,-1
+2026-05-19,2,left,Volume,delta,43.860975557714625,-1
+2026-05-20,2,left,Volume,delta,24.1441442649941,-1
+2026-05-21,2,left,Volume,delta,33.47412652849046,-1
+2026-05-22,2,left,Volume,delta,20.509058234880083,-1
+2026-05-26,2,left,Volume,delta,16.089536324927476,-1
+2026-05-27,2,left,Volume,delta,27.495777196027927,-1
+2026-05-28,2,left,Volume,delta,11.796481694092456,-1
+2026-05-29,2,left,Volume,delta,9.557805374935434,-1
+2026-06-01,2,left,Volume,delta,26.117499489785786,-1
+2026-06-02,2,left,Volume,delta,20.31459812244525,-1
+2026-06-03,2,left,Volume,delta,-8.576551702912926,-1
+2026-06-04,2,left,Volume,delta,7.879158508851467,-1
+2026-06-05,2,left,Volume,delta,11.585324922170729,-1
+2026-02-02,3,left,AHT,delta,-1.200413622175808,-1
+2026-02-03,3,left,AHT,delta,-1.3920987649088532,-1
+2026-02-04,3,left,AHT,delta,-0.8487078694815727,-1
+2026-02-05,3,left,AHT,delta,4.437458539838633,-1
+2026-02-06,3,left,AHT,delta,3.495621829467876,-1
+2026-02-09,3,left,AHT,delta,-7.153246598703048,-1
+2026-02-10,3,left,AHT,delta,-10.461421669682721,-1
+2026-02-11,3,left,AHT,delta,3.869920256798179,-1
+2026-02-12,3,left,AHT,delta,-2.9003261365977515,-1
+2026-02-13,3,left,AHT,delta,7.067570768030757,-1
+2026-02-16,3,left,AHT,delta,-12.630702039937752,-1
+2026-02-17,3,left,AHT,delta,-3.2283475640545247,-1
+2026-02-18,3,left,AHT,delta,0.1439276313265741,-1
+2026-02-19,3,left,AHT,delta,-6.596535316516429,-1
+2026-02-20,3,left,AHT,delta,1.134635048061643,-1
+2026-02-23,3,left,AHT,delta,-1.5226699604238705,-1
+2026-02-24,3,left,AHT,delta,-7.979188975991897,-1
+2026-02-25,3,left,AHT,delta,6.052061324946512,-1
+2026-02-26,3,left,AHT,delta,-7.056017280131079,-1
+2026-02-27,3,left,AHT,delta,1.6423520791099304,-1
+2026-03-02,3,left,AHT,delta,-9.044510359640872,-1
+2026-03-03,3,left,AHT,delta,-0.41151587340443446,-1
+2026-03-04,3,left,AHT,delta,-0.7695092367832832,-1
+2026-03-05,3,left,AHT,delta,-3.143620162757615,-1
+2026-03-06,3,left,AHT,delta,-3.426394082007305,-1
+2026-03-09,3,left,AHT,delta,-24.500233362444757,-1
+2026-03-10,3,left,AHT,delta,-3.530072008549832,-1
+2026-03-11,3,left,AHT,delta,3.5253895142082508,-1
+2026-03-12,3,left,AHT,delta,-1.2060310922564619,-1
+2026-03-13,3,left,AHT,delta,-1.5227085904576956,-1
+2026-03-16,3,left,AHT,delta,-11.502888870134122,-1
+2026-03-17,3,left,AHT,delta,7.459999481281668,-1
+2026-03-18,3,left,AHT,delta,5.449108438881604,-1
+2026-03-19,3,left,AHT,delta,3.0107715261869608,-1
+2026-03-20,3,left,AHT,delta,3.77396286053065,-1
+2026-03-23,3,left,AHT,delta,-9.091494685128746,-1
+2026-03-24,3,left,AHT,delta,4.637529196081542,-1
+2026-03-25,3,left,AHT,delta,2.4775656615352526,-1
+2026-03-26,3,left,AHT,delta,0.08822304428407808,-1
+2026-03-27,3,left,AHT,delta,2.009252222386747,-1
+2026-03-30,3,left,AHT,delta,-11.471596538470896,-1
+2026-03-31,3,left,AHT,delta,0.595651392838928,-1
+2026-04-01,3,left,AHT,delta,2.7276313989961554,-1
+2026-04-02,3,left,AHT,delta,0.8985324507690269,-1
+2026-04-07,3,left,AHT,delta,0.1817069063144357,-1
+2026-04-08,3,left,AHT,delta,3.9239272160908216,-1
+2026-04-09,3,left,AHT,delta,5.792208845384536,-1
+2026-04-10,3,left,AHT,delta,10.88921295311499,-1
+2026-04-13,3,left,AHT,delta,-14.533995872534787,-1
+2026-04-14,3,left,AHT,delta,6.685035421045588,-1
+2026-04-15,3,left,AHT,delta,-0.5969101694652932,-1
+2026-04-16,3,left,AHT,delta,-1.7949953311958102,-1
+2026-04-17,3,left,AHT,delta,-0.4704125196003194,-1
+2026-04-20,3,left,AHT,delta,-12.0572015453358,-1
+2026-04-21,3,left,AHT,delta,-0.7193846950364023,-1
+2026-04-22,3,left,AHT,delta,2.5316672834014198,-1
+2026-04-23,3,left,AHT,delta,3.2634979276398357,-1
+2026-04-24,3,left,AHT,delta,-5.868299781004038,-1
+2026-04-27,3,left,AHT,delta,-15.161815663745747,-1
+2026-04-28,3,left,AHT,delta,5.073200111675961,-1
+2026-04-29,3,left,AHT,delta,0.1826066323289882,-1
+2026-04-30,3,left,AHT,delta,9.424543830470768,-1
+2026-05-01,3,left,AHT,delta,1.1975950522033583,-1
+2026-05-05,3,left,AHT,delta,3.006496077360159,-1
+2026-05-06,3,left,AHT,delta,-6.604392093555774,-1
+2026-05-07,3,left,AHT,delta,11.545819332441745,-1
+2026-05-08,3,left,AHT,delta,6.176363509647875,-1
+2026-05-11,3,left,AHT,delta,3.0376138215868522,-1
+2026-05-12,3,left,AHT,delta,58.487368163445865,-1
+2026-05-13,3,left,AHT,delta,32.521477951271336,-1
+2026-05-14,3,left,AHT,delta,28.636895050301906,-1
+2026-05-15,3,left,AHT,delta,19.837492230979052,-1
+2026-05-18,3,left,AHT,delta,17.427378552177874,-1
+2026-05-19,3,left,AHT,delta,6.108739346794064,-1
+2026-05-20,3,left,AHT,delta,3.7208389030365545,-1
+2026-05-21,3,left,AHT,delta,-1.9019320161923075,-1
+2026-05-22,3,left,AHT,delta,4.691818845706234,-1
+2026-05-26,3,left,AHT,delta,-6.409925128305086,-1
+2026-05-27,3,left,AHT,delta,-5.745139128863178,-1
+2026-05-28,3,left,AHT,delta,-8.797529659950307,-1
+2026-05-29,3,left,AHT,delta,6.882504717027448,-1
+2026-06-01,3,left,AHT,delta,13.012320695352642,-1
+2026-06-02,3,left,AHT,delta,-6.746436194325182,-1
+2026-06-03,3,left,AHT,delta,-3.549067576570664,-1
+2026-06-04,3,left,AHT,delta,-6.939608876155811,-1
+2026-06-05,3,left,AHT,delta,-0.2964093346391446,-1
+2026-02-02,4,left,Efficiency,delta,-16.758427841238813,-1
+2026-02-03,4,left,Efficiency,delta,-11.914811804196802,-1
+2026-02-04,4,left,Efficiency,delta,-11.964977767374819,-1
+2026-02-05,4,left,Efficiency,delta,-11.839728187535172,-1
+2026-02-06,4,left,Efficiency,delta,-9.354361666866339,-1
+2026-02-09,4,left,Efficiency,delta,-19.334429995241635,-1
+2026-02-10,4,left,Efficiency,delta,-15.173953288750909,-1
+2026-02-11,4,left,Efficiency,delta,-13.410944129707048,-1
+2026-02-12,4,left,Efficiency,delta,-12.01216712962298,-1
+2026-02-13,4,left,Efficiency,delta,-6.603597241899536,-1
+2026-02-16,4,left,Efficiency,delta,-19.654738808097363,-1
+2026-02-17,4,left,Efficiency,delta,-11.196186494029405,-1
+2026-02-18,4,left,Efficiency,delta,-13.206264074709395,-1
+2026-02-19,4,left,Efficiency,delta,-11.100665369248588,-1
+2026-02-20,4,left,Efficiency,delta,-6.660513782655926,-1
+2026-02-23,4,left,Efficiency,delta,-22.299864995598057,-1
+2026-02-24,4,left,Efficiency,delta,-16.244757549145447,-1
+2026-02-25,4,left,Efficiency,delta,-13.618584734368937,-1
+2026-02-26,4,left,Efficiency,delta,-13.062478257303155,-1
+2026-02-27,4,left,Efficiency,delta,-9.528204695846057,-1
+2026-03-02,4,left,Efficiency,delta,-24.20830415713948,-1
+2026-03-03,4,left,Efficiency,delta,-14.64203054021067,-1
+2026-03-04,4,left,Efficiency,delta,-15.275552909050077,-1
+2026-03-05,4,left,Efficiency,delta,-13.861900359902165,-1
+2026-03-06,4,left,Efficiency,delta,-8.622949204333565,-1
+2026-03-09,4,left,Efficiency,delta,-50.42103980433092,-1
+2026-03-10,4,left,Efficiency,delta,-34.11062346669428,-1
+2026-03-11,4,left,Efficiency,delta,-28.856306068273796,-1
+2026-03-12,4,left,Efficiency,delta,-19.121977429363255,-1
+2026-03-13,4,left,Efficiency,delta,-16.654163134395787,-1
+2026-03-16,4,left,Efficiency,delta,-29.29102227879531,-1
+2026-03-17,4,left,Efficiency,delta,-22.508986493155305,-1
+2026-03-18,4,left,Efficiency,delta,-19.362688508892518,-1
+2026-03-19,4,left,Efficiency,delta,-15.363780394783134,-1
+2026-03-20,4,left,Efficiency,delta,-12.804986094405535,-1
+2026-03-23,4,left,Efficiency,delta,-35.79130518835598,-1
+2026-03-24,4,left,Efficiency,delta,-25.386006800558903,-1
+2026-03-25,4,left,Efficiency,delta,-24.364017485079273,-1
+2026-03-26,4,left,Efficiency,delta,-18.974854913171498,-1
+2026-03-27,4,left,Efficiency,delta,-20.614491812901008,-1
+2026-03-30,4,left,Efficiency,delta,-40.14421319261055,-1
+2026-03-31,4,left,Efficiency,delta,-31.518803605351422,-1
+2026-04-01,4,left,Efficiency,delta,-29.000220927765326,-1
+2026-04-02,4,left,Efficiency,delta,-29.625203471005705,-1
+2026-04-07,4,left,Efficiency,delta,-27.767632531217316,-1
+2026-04-08,4,left,Efficiency,delta,-17.33473226831859,-1
+2026-04-09,4,left,Efficiency,delta,-16.42856237444363,-1
+2026-04-10,4,left,Efficiency,delta,-14.294082310665885,-1
+2026-04-13,4,left,Efficiency,delta,-25.947244229694377,-1
+2026-04-14,4,left,Efficiency,delta,-20.31798303218659,-1
+2026-04-15,4,left,Efficiency,delta,-17.728179376444075,-1
+2026-04-16,4,left,Efficiency,delta,-16.951833199728696,-1
+2026-04-17,4,left,Efficiency,delta,-12.332914336682052,-1
+2026-04-20,4,left,Efficiency,delta,-26.16347540516864,-1
+2026-04-21,4,left,Efficiency,delta,-20.37530889781874,-1
+2026-04-22,4,left,Efficiency,delta,-19.398336321459,-1
+2026-04-23,4,left,Efficiency,delta,-17.26659378661776,-1
+2026-04-24,4,left,Efficiency,delta,-15.504020364778057,-1
+2026-04-27,4,left,Efficiency,delta,-27.372070246166004,-1
+2026-04-28,4,left,Efficiency,delta,-23.855780360005554,-1
+2026-04-29,4,left,Efficiency,delta,-17.914864167274743,-1
+2026-04-30,4,left,Efficiency,delta,-15.940377735972561,-1
+2026-05-01,4,left,Efficiency,delta,-15.869352512687783,-1
+2026-05-05,4,left,Efficiency,delta,-23.221198680437965,-1
+2026-05-06,4,left,Efficiency,delta,-18.28856312259552,-1
+2026-05-07,4,left,Efficiency,delta,-17.777993690127005,-1
+2026-05-08,4,left,Efficiency,delta,-14.948344592084482,-1
+2026-05-11,4,left,Efficiency,delta,-32.10016398462619,-1
+2026-05-12,4,left,Efficiency,delta,-47.27071949483911,-1
+2026-05-13,4,left,Efficiency,delta,-41.66624037122949,-1
+2026-05-14,4,left,Efficiency,delta,-29.55636016379981,-1
+2026-05-15,4,left,Efficiency,delta,-23.7540353572644,-1
+2026-05-18,4,left,Efficiency,delta,-35.15225885151767,-1
+2026-05-19,4,left,Efficiency,delta,-27.81106503433523,-1
+2026-05-20,4,left,Efficiency,delta,-23.818043506432275,-1
+2026-05-21,4,left,Efficiency,delta,-21.321343869259522,-1
+2026-05-22,4,left,Efficiency,delta,-18.99074800203175,-1
+2026-05-26,4,left,Efficiency,delta,-23.733913194688455,-1
+2026-05-27,4,left,Efficiency,delta,-22.458068316534195,-1
+2026-05-28,4,left,Efficiency,delta,-18.719760311555774,-1
+2026-05-29,4,left,Efficiency,delta,-18.844819416719417,-1
+2026-06-01,4,left,Efficiency,delta,-32.030726781684905,-1
+2026-06-02,4,left,Efficiency,delta,-24.49660646917829,-1
+2026-06-03,4,left,Efficiency,delta,-18.427239741347705,-1
+2026-06-04,4,left,Efficiency,delta,-20.201627967264187,-1
+2026-06-05,4,left,Efficiency,delta,-17.460161678235465,-1
+2026-02-02,5,left,Actual required,total,366.0,0
+2026-02-03,5,left,Actual required,total,329.5,0
+2026-02-04,5,left,Actual required,total,331.0,0
+2026-02-05,5,left,Actual required,total,331.0,0
+2026-02-06,5,left,Actual required,total,307.5,0
+2026-02-09,5,left,Actual required,total,384.5,0
+2026-02-10,5,left,Actual required,total,358.5,0
+2026-02-11,5,left,Actual required,total,336.5,0
+2026-02-12,5,left,Actual required,total,331.5,0
+2026-02-13,5,left,Actual required,total,304.0,0
+2026-02-16,5,left,Actual required,total,386.0,0
+2026-02-17,5,left,Actual required,total,335.5,0
+2026-02-18,5,left,Actual required,total,336.5,0
+2026-02-19,5,left,Actual required,total,329.5,0
+2026-02-20,5,left,Actual required,total,301.0,0
+2026-02-23,5,left,Actual required,total,399.5,0
+2026-02-24,5,left,Actual required,total,354.5,0
+2026-02-25,5,left,Actual required,total,352.0,0
+2026-02-26,5,left,Actual required,total,345.0,0
+2026-02-27,5,left,Actual required,total,324.5,0
+2026-03-02,5,left,Actual required,total,412.5,0
+2026-03-03,5,left,Actual required,total,350.5,0
+2026-03-04,5,left,Actual required,total,349.0,0
+2026-03-05,5,left,Actual required,total,349.5,0
+2026-03-06,5,left,Actual required,total,314.0,0
+2026-03-09,5,left,Actual required,total,572.0,0
+2026-03-10,5,left,Actual required,total,480.0,0
+2026-03-11,5,left,Actual required,total,443.5,0
+2026-03-12,5,left,Actual required,total,393.5,0
+2026-03-13,5,left,Actual required,total,371.5,0
+2026-03-16,5,left,Actual required,total,450.5,0
+2026-03-17,5,left,Actual required,total,411.5,0
+2026-03-18,5,left,Actual required,total,383.5,0
+2026-03-19,5,left,Actual required,total,363.5,0
+2026-03-20,5,left,Actual required,total,346.0,0
+2026-03-23,5,left,Actual required,total,485.5,0
+2026-03-24,5,left,Actual required,total,422.0,0
+2026-03-25,5,left,Actual required,total,410.0,0
+2026-03-26,5,left,Actual required,total,382.0,0
+2026-03-27,5,left,Actual required,total,395.0,0
+2026-03-30,5,left,Actual required,total,515.0,0
+2026-03-31,5,left,Actual required,total,459.5,0
+2026-04-01,5,left,Actual required,total,441.0,0
+2026-04-02,5,left,Actual required,total,444.0,0
+2026-04-07,5,left,Actual required,total,431.5,0
+2026-04-08,5,left,Actual required,total,374.5,0
+2026-04-09,5,left,Actual required,total,357.0,0
+2026-04-10,5,left,Actual required,total,354.0,0
+2026-04-13,5,left,Actual required,total,429.0,0
+2026-04-14,5,left,Actual required,total,399.0,0
+2026-04-15,5,left,Actual required,total,371.0,0
+2026-04-16,5,left,Actual required,total,361.5,0
+2026-04-17,5,left,Actual required,total,342.5,0
+2026-04-20,5,left,Actual required,total,424.5,0
+2026-04-21,5,left,Actual required,total,388.0,0
+2026-04-22,5,left,Actual required,total,377.0,0
+2026-04-23,5,left,Actual required,total,372.0,0
+2026-04-24,5,left,Actual required,total,361.0,0
+2026-04-27,5,left,Actual required,total,426.5,0
+2026-04-28,5,left,Actual required,total,408.5,0
+2026-04-29,5,left,Actual required,total,373.0,0
+2026-04-30,5,left,Actual required,total,360.0,0
+2026-05-01,5,left,Actual required,total,357.5,0
+2026-05-05,5,left,Actual required,total,399.5,0
+2026-05-06,5,left,Actual required,total,371.0,0
+2026-05-07,5,left,Actual required,total,374.0,0
+2026-05-08,5,left,Actual required,total,351.0,0
+2026-05-11,5,left,Actual required,total,460.0,0
+2026-05-12,5,left,Actual required,total,563.5,0
+2026-05-13,5,left,Actual required,total,524.5,0
+2026-05-14,5,left,Actual required,total,455.5,0
+2026-05-15,5,left,Actual required,total,419.5,0
+2026-05-18,5,left,Actual required,total,478.0,0
+2026-05-19,5,left,Actual required,total,441.5,0
+2026-05-20,5,left,Actual required,total,407.0,0
+2026-05-21,5,left,Actual required,total,398.5,0
+2026-05-22,5,left,Actual required,total,379.5,0
+2026-05-26,5,left,Actual required,total,415.0,0
+2026-05-27,5,left,Actual required,total,404.0,0
+2026-05-28,5,left,Actual required,total,381.0,0
+2026-05-29,5,left,Actual required,total,374.5,0
+2026-06-01,5,left,Actual required,total,462.5,0
+2026-06-02,5,left,Actual required,total,419.0,0
+2026-06-03,5,left,Actual required,total,381.5,0
+2026-06-04,5,left,Actual required,total,388.0,0
+2026-06-05,5,left,Actual required,total,373.5,0
+2026-02-02,6,middle,Result gap,gap,81.17593649026355,1
+2026-02-03,6,middle,Result gap,gap,116.98669075784125,1
+2026-02-04,6,middle,Result gap,gap,104.25333118159688,1
+2026-02-05,6,middle,Result gap,gap,114.01193993262058,1
+2026-02-06,6,middle,Result gap,gap,139.79211862899479,1
+2026-02-09,6,middle,Result gap,gap,69.27222571938523,1
+2026-02-10,6,middle,Result gap,gap,41.277148987918565,1
+2026-02-11,6,middle,Result gap,gap,117.62933904858676,1
+2026-02-12,6,middle,Result gap,gap,122.69963609346951,1
+2026-02-13,6,middle,Result gap,gap,141.6787720968992,1
+2026-02-16,6,middle,Result gap,gap,56.28435378631923,1
+2026-02-17,6,middle,Result gap,gap,99.65692365919,1
+2026-02-18,6,middle,Result gap,gap,99.07022039856025,1
+2026-02-19,6,middle,Result gap,gap,133.05184468364212,1
+2026-02-20,6,middle,Result gap,gap,154.16734070134066,1
+2026-02-23,6,middle,Result gap,gap,44.383094070482,1
+2026-02-24,6,middle,Result gap,gap,80.99420277076871,1
+2026-02-25,6,middle,Result gap,gap,89.27774884638302,1
+2026-02-26,6,middle,Result gap,gap,63.62166521137328,1
+2026-02-27,6,middle,Result gap,gap,112.88235284932864,1
+2026-03-02,6,middle,Result gap,gap,34.87320238984273,1
+2026-03-03,6,middle,Result gap,gap,99.0340812745257,1
+2026-03-04,6,middle,Result gap,gap,102.3645098939678,1
+2026-03-05,6,middle,Result gap,gap,93.74302882488212,1
+2026-03-06,6,middle,Result gap,gap,137.1898031908555,1
+2026-03-09,6,middle,Result gap,gap,-67.98868679363932,1
+2026-03-10,6,middle,Result gap,gap,12.876618307991407,1
+2026-03-11,6,middle,Result gap,gap,34.01767736057019,1
+2026-03-12,6,middle,Result gap,gap,65.73620600381952,1
+2026-03-13,6,middle,Result gap,gap,35.520206271377106,1
+2026-03-16,6,middle,Result gap,gap,-4.878620123209089,1
+2026-03-17,6,middle,Result gap,gap,35.89914706332121,1
+2026-03-18,6,middle,Result gap,gap,72.8076636634213,1
+2026-03-19,6,middle,Result gap,gap,60.256761380134776,1
+2026-03-20,6,middle,Result gap,gap,99.21917997691531,1
+2026-03-23,6,middle,Result gap,gap,-40.9595847584103,1
+2026-03-24,6,middle,Result gap,gap,21.315789628726577,1
+2026-03-25,6,middle,Result gap,gap,14.018238119876571,1
+2026-03-26,6,middle,Result gap,gap,61.961005803938576,1
+2026-03-27,6,middle,Result gap,gap,101.03802212522032,1
+2026-03-30,6,middle,Result gap,gap,-37.00529172542855,1
+2026-03-31,6,middle,Result gap,gap,-37.800729355963995,1
+2026-04-01,6,middle,Result gap,gap,8.384056855087351,1
+2026-04-02,6,middle,Result gap,gap,15.833155244665079,1
+2026-04-07,6,middle,Result gap,gap,-16.218457938051245,1
+2026-04-08,6,middle,Result gap,gap,29.831641004674168,1
+2026-04-09,6,middle,Result gap,gap,65.1500014215091,1
+2026-04-10,6,middle,Result gap,gap,26.20004213100316,1
+2026-04-13,6,middle,Result gap,gap,15.733724449896442,1
+2026-04-14,6,middle,Result gap,gap,37.96793554738451,1
+2026-04-15,6,middle,Result gap,gap,59.30938442606288,1
+2026-04-16,6,middle,Result gap,gap,87.81925593878196,1
+2026-04-17,6,middle,Result gap,gap,64.96322954463182,1
+2026-04-20,6,middle,Result gap,gap,5.2181948569063366,1
+2026-04-21,6,middle,Result gap,gap,67.28204392165276,1
+2026-04-22,6,middle,Result gap,gap,71.13576903639535,1
+2026-04-23,6,middle,Result gap,gap,70.74542180132943,1
+2026-04-24,6,middle,Result gap,gap,86.12551475783579,1
+2026-04-27,6,middle,Result gap,gap,3.3124418489936716,1
+2026-04-28,6,middle,Result gap,gap,46.44503851027423,1
+2026-04-29,6,middle,Result gap,gap,78.01465766493635,1
+2026-04-30,6,middle,Result gap,gap,90.92910630417106,1
+2026-05-01,6,middle,Result gap,gap,66.16549076050495,1
+2026-05-05,6,middle,Result gap,gap,58.440572190331636,1
+2026-05-06,6,middle,Result gap,gap,76.71611078917834,1
+2026-05-07,6,middle,Result gap,gap,70.07973919828532,1
+2026-05-08,6,middle,Result gap,gap,85.33275895355592,1
+2026-05-11,6,middle,Result gap,gap,-59.34284495319122,1
+2026-05-12,6,middle,Result gap,gap,-75.94110256252986,1
+2026-05-13,6,middle,Result gap,gap,-72.96859590306047,1
+2026-05-14,6,middle,Result gap,gap,23.982457459141187,1
+2026-05-15,6,middle,Result gap,gap,27.594983235363316,1
+2026-05-18,6,middle,Result gap,gap,-40.85544947352395,1
+2026-05-19,6,middle,Result gap,gap,15.54910510098108,1
+2026-05-20,6,middle,Result gap,gap,36.46320954870731,1
+2026-05-21,6,middle,Result gap,gap,39.263478763954595,1
+2026-05-22,6,middle,Result gap,gap,72.52391759895238,1
+2026-05-26,6,middle,Result gap,gap,-6.555093094684537,1
+2026-05-27,6,middle,Result gap,gap,17.66372143489417,1
+2026-05-28,6,middle,Result gap,gap,30.590511716796016,1
+2026-05-29,6,middle,Result gap,gap,27.138446077542937,1
+2026-06-01,6,middle,Result gap,gap,-20.285794700692634,1
+2026-06-02,6,middle,Result gap,gap,40.42237039371912,1
+2026-06-03,6,middle,Result gap,gap,65.77548219022191,1
+2026-06-04,6,middle,Result gap,gap,11.534929300470026,1
+2026-06-05,6,middle,Result gap,gap,61.453326017611346,1
+2026-02-02,7,right,Actual capacity,total,447.17593649026355,0
+2026-02-03,7,right,Actual capacity,total,446.48669075784125,0
+2026-02-04,7,right,Actual capacity,total,435.2533311815969,0
+2026-02-05,7,right,Actual capacity,total,445.0119399326206,0
+2026-02-06,7,right,Actual capacity,total,447.2921186289948,0
+2026-02-09,7,right,Actual capacity,total,453.77222571938523,0
+2026-02-10,7,right,Actual capacity,total,399.77714898791857,0
+2026-02-11,7,right,Actual capacity,total,454.12933904858676,0
+2026-02-12,7,right,Actual capacity,total,454.1996360934695,0
+2026-02-13,7,right,Actual capacity,total,445.6787720968992,0
+2026-02-16,7,right,Actual capacity,total,442.28435378631923,0
+2026-02-17,7,right,Actual capacity,total,435.15692365919,0
+2026-02-18,7,right,Actual capacity,total,435.57022039856025,0
+2026-02-19,7,right,Actual capacity,total,462.5518446836421,0
+2026-02-20,7,right,Actual capacity,total,455.16734070134066,0
+2026-02-23,7,right,Actual capacity,total,443.883094070482,0
+2026-02-24,7,right,Actual capacity,total,435.4942027707687,0
+2026-02-25,7,right,Actual capacity,total,441.277748846383,0
+2026-02-26,7,right,Actual capacity,total,408.6216652113733,0
+2026-02-27,7,right,Actual capacity,total,437.38235284932864,0
+2026-03-02,7,right,Actual capacity,total,447.37320238984273,0
+2026-03-03,7,right,Actual capacity,total,449.5340812745257,0
+2026-03-04,7,right,Actual capacity,total,451.3645098939678,0
+2026-03-05,7,right,Actual capacity,total,443.2430288248821,0
+2026-03-06,7,right,Actual capacity,total,451.1898031908555,0
+2026-03-09,7,right,Actual capacity,total,504.0113132063607,0
+2026-03-10,7,right,Actual capacity,total,492.8766183079914,0
+2026-03-11,7,right,Actual capacity,total,477.5176773605702,0
+2026-03-12,7,right,Actual capacity,total,459.2362060038195,0
+2026-03-13,7,right,Actual capacity,total,407.0202062713771,0
+2026-03-16,7,right,Actual capacity,total,445.6213798767909,0
+2026-03-17,7,right,Actual capacity,total,447.3991470633212,0
+2026-03-18,7,right,Actual capacity,total,456.3076636634213,0
+2026-03-19,7,right,Actual capacity,total,423.7567613801348,0
+2026-03-20,7,right,Actual capacity,total,445.2191799769153,0
+2026-03-23,7,right,Actual capacity,total,444.5404152415897,0
+2026-03-24,7,right,Actual capacity,total,443.3157896287266,0
+2026-03-25,7,right,Actual capacity,total,424.01823811987657,0
+2026-03-26,7,right,Actual capacity,total,443.9610058039386,0
+2026-03-27,7,right,Actual capacity,total,496.0380221252203,0
+2026-03-30,7,right,Actual capacity,total,477.99470827457145,0
+2026-03-31,7,right,Actual capacity,total,421.699270644036,0
+2026-04-01,7,right,Actual capacity,total,449.38405685508735,0
+2026-04-02,7,right,Actual capacity,total,459.8331552446651,0
+2026-04-07,7,right,Actual capacity,total,415.28154206194876,0
+2026-04-08,7,right,Actual capacity,total,404.33164100467417,0
+2026-04-09,7,right,Actual capacity,total,422.1500014215091,0
+2026-04-10,7,right,Actual capacity,total,380.20004213100316,0
+2026-04-13,7,right,Actual capacity,total,444.73372444989644,0
+2026-04-14,7,right,Actual capacity,total,436.9679355473845,0
+2026-04-15,7,right,Actual capacity,total,430.3093844260629,0
+2026-04-16,7,right,Actual capacity,total,449.31925593878196,0
+2026-04-17,7,right,Actual capacity,total,407.4632295446318,0
+2026-04-20,7,right,Actual capacity,total,429.71819485690634,0
+2026-04-21,7,right,Actual capacity,total,455.28204392165276,0
+2026-04-22,7,right,Actual capacity,total,448.13576903639535,0
+2026-04-23,7,right,Actual capacity,total,442.7454218013294,0
+2026-04-24,7,right,Actual capacity,total,447.1255147578358,0
+2026-04-27,7,right,Actual capacity,total,429.81244184899367,0
+2026-04-28,7,right,Actual capacity,total,454.94503851027423,0
+2026-04-29,7,right,Actual capacity,total,451.01465766493635,0
+2026-04-30,7,right,Actual capacity,total,450.92910630417106,0
+2026-05-01,7,right,Actual capacity,total,423.66549076050495,0
+2026-05-05,7,right,Actual capacity,total,457.94057219033164,0
+2026-05-06,7,right,Actual capacity,total,447.71611078917834,0
+2026-05-07,7,right,Actual capacity,total,444.0797391982853,0
+2026-05-08,7,right,Actual capacity,total,436.3327589535559,0
+2026-05-11,7,right,Actual capacity,total,400.6571550468088,0
+2026-05-12,7,right,Actual capacity,total,487.55889743747014,0
+2026-05-13,7,right,Actual capacity,total,451.5314040969395,0
+2026-05-14,7,right,Actual capacity,total,479.4824574591412,0
+2026-05-15,7,right,Actual capacity,total,447.0949832353633,0
+2026-05-18,7,right,Actual capacity,total,437.14455052647605,0
+2026-05-19,7,right,Actual capacity,total,457.0491051009811,0
+2026-05-20,7,right,Actual capacity,total,443.4632095487073,0
+2026-05-21,7,right,Actual capacity,total,437.7634787639546,0
+2026-05-22,7,right,Actual capacity,total,452.0239175989524,0
+2026-05-26,7,right,Actual capacity,total,408.44490690531546,0
+2026-05-27,7,right,Actual capacity,total,421.66372143489417,0
+2026-05-28,7,right,Actual capacity,total,411.590511716796,0
+2026-05-29,7,right,Actual capacity,total,401.63844607754294,0
+2026-06-01,7,right,Actual capacity,total,442.21420529930737,0
+2026-06-02,7,right,Actual capacity,total,459.4223703937191,0
+2026-06-03,7,right,Actual capacity,total,447.2754821902219,0
+2026-06-04,7,right,Actual capacity,total,399.53492930047,0
+2026-06-05,7,right,Actual capacity,total,434.95332601761135,0
+2026-02-02,8,right,Overtime,delta,0.0,1
+2026-02-03,8,right,Overtime,delta,0.0,1
+2026-02-04,8,right,Overtime,delta,0.0,1
+2026-02-05,8,right,Overtime,delta,0.0,1
+2026-02-06,8,right,Overtime,delta,0.0,1
+2026-02-09,8,right,Overtime,delta,0.0,1
+2026-02-10,8,right,Overtime,delta,0.0,1
+2026-02-11,8,right,Overtime,delta,0.0,1
+2026-02-12,8,right,Overtime,delta,0.0,1
+2026-02-13,8,right,Overtime,delta,0.0,1
+2026-02-16,8,right,Overtime,delta,0.0,1
+2026-02-17,8,right,Overtime,delta,0.0,1
+2026-02-18,8,right,Overtime,delta,0.0,1
+2026-02-19,8,right,Overtime,delta,0.0,1
+2026-02-20,8,right,Overtime,delta,0.0,1
+2026-02-23,8,right,Overtime,delta,0.0,1
+2026-02-24,8,right,Overtime,delta,0.0,1
+2026-02-25,8,right,Overtime,delta,0.0,1
+2026-02-26,8,right,Overtime,delta,0.0,1
+2026-02-27,8,right,Overtime,delta,0.0,1
+2026-03-02,8,right,Overtime,delta,0.0,1
+2026-03-03,8,right,Overtime,delta,0.0,1
+2026-03-04,8,right,Overtime,delta,0.0,1
+2026-03-05,8,right,Overtime,delta,0.0,1
+2026-03-06,8,right,Overtime,delta,0.0,1
+2026-03-09,8,right,Overtime,delta,34.99999999999999,1
+2026-03-10,8,right,Overtime,delta,6.735464021195978,1
+2026-03-11,8,right,Overtime,delta,0.0,1
+2026-03-12,8,right,Overtime,delta,0.0,1
+2026-03-13,8,right,Overtime,delta,0.0,1
+2026-03-16,8,right,Overtime,delta,12.679389020051353,1
+2026-03-17,8,right,Overtime,delta,0.0,1
+2026-03-18,8,right,Overtime,delta,0.0,1
+2026-03-19,8,right,Overtime,delta,0.0,1
+2026-03-20,8,right,Overtime,delta,0.0,1
+2026-03-23,8,right,Overtime,delta,9.14476715637478,1
+2026-03-24,8,right,Overtime,delta,0.0,1
+2026-03-25,8,right,Overtime,delta,0.0,1
+2026-03-26,8,right,Overtime,delta,0.0,1
+2026-03-27,8,right,Overtime,delta,0.0,1
+2026-03-30,8,right,Overtime,delta,34.99999999999999,1
+2026-03-31,8,right,Overtime,delta,0.0,1
+2026-04-01,8,right,Overtime,delta,0.0,1
+2026-04-02,8,right,Overtime,delta,0.0,1
+2026-04-07,8,right,Overtime,delta,0.0,1
+2026-04-08,8,right,Overtime,delta,0.0,1
+2026-04-09,8,right,Overtime,delta,0.0,1
+2026-04-10,8,right,Overtime,delta,0.0,1
+2026-04-13,8,right,Overtime,delta,0.0,1
+2026-04-14,8,right,Overtime,delta,0.0,1
+2026-04-15,8,right,Overtime,delta,0.0,1
+2026-04-16,8,right,Overtime,delta,0.0,1
+2026-04-17,8,right,Overtime,delta,0.0,1
+2026-04-20,8,right,Overtime,delta,0.0,1
+2026-04-21,8,right,Overtime,delta,0.0,1
+2026-04-22,8,right,Overtime,delta,0.0,1
+2026-04-23,8,right,Overtime,delta,0.0,1
+2026-04-24,8,right,Overtime,delta,0.0,1
+2026-04-27,8,right,Overtime,delta,0.0,1
+2026-04-28,8,right,Overtime,delta,0.0,1
+2026-04-29,8,right,Overtime,delta,0.0,1
+2026-04-30,8,right,Overtime,delta,0.0,1
+2026-05-01,8,right,Overtime,delta,0.0,1
+2026-05-05,8,right,Overtime,delta,0.0,1
+2026-05-06,8,right,Overtime,delta,0.0,1
+2026-05-07,8,right,Overtime,delta,0.0,1
+2026-05-08,8,right,Overtime,delta,0.0,1
+2026-05-11,8,right,Overtime,delta,0.0,1
+2026-05-12,8,right,Overtime,delta,0.0,1
+2026-05-13,8,right,Overtime,delta,0.0,1
+2026-05-14,8,right,Overtime,delta,0.0,1
+2026-05-15,8,right,Overtime,delta,0.0,1
+2026-05-18,8,right,Overtime,delta,0.0,1
+2026-05-19,8,right,Overtime,delta,0.0,1
+2026-05-20,8,right,Overtime,delta,0.0,1
+2026-05-21,8,right,Overtime,delta,0.0,1
+2026-05-22,8,right,Overtime,delta,0.0,1
+2026-05-26,8,right,Overtime,delta,0.0,1
+2026-05-27,8,right,Overtime,delta,0.0,1
+2026-05-28,8,right,Overtime,delta,0.0,1
+2026-05-29,8,right,Overtime,delta,0.0,1
+2026-06-01,8,right,Overtime,delta,0.0,1
+2026-06-02,8,right,Overtime,delta,0.0,1
+2026-06-03,8,right,Overtime,delta,0.0,1
+2026-06-04,8,right,Overtime,delta,0.0,1
+2026-06-05,8,right,Overtime,delta,0.0,1
+2026-02-02,9,right,Time away,delta,3.581727658275693,1
+2026-02-03,9,right,Time away,delta,3.5711708839798204,1
+2026-02-04,9,right,Time away,delta,-12.638996429801372,1
+2026-02-05,9,right,Time away,delta,4.324871426761589,1
+2026-02-06,9,right,Time away,delta,2.5821626023624695,1
+2026-02-09,9,right,Time away,delta,7.460309150769488,1
+2026-02-10,9,right,Time away,delta,-36.02886116263383,1
+2026-02-11,9,right,Time away,delta,7.821751335465614,1
+2026-02-12,9,right,Time away,delta,10.02696112582969,1
+2026-02-13,9,right,Time away,delta,1.740291374349284,1
+2026-02-16,9,right,Time away,delta,-1.012343613130756,1
+2026-02-17,9,right,Time away,delta,-8.860278738450765,1
+2026-02-18,9,right,Time away,delta,-6.404256841342389,1
+2026-02-19,9,right,Time away,delta,18.237532037391166,1
+2026-02-20,9,right,Time away,delta,8.113859544884637,1
+2026-02-23,9,right,Time away,delta,0.6490416073379578,1
+2026-02-24,9,right,Time away,delta,-7.356622660358255,1
+2026-02-25,9,right,Time away,delta,-1.8738434996928286,1
+2026-02-26,9,right,Time away,delta,10.932217990923789,1
+2026-02-27,9,right,Time away,delta,-1.619696701456219,1
+2026-03-02,9,right,Time away,delta,6.301489972012391,1
+2026-03-03,9,right,Time away,delta,7.3807685015428435,1
+2026-03-04,9,right,Time away,delta,10.297896531233508,1
+2026-03-05,9,right,Time away,delta,-3.2361976205772853,1
+2026-03-06,9,right,Time away,delta,5.782836716843963,1
+2026-03-09,9,right,Time away,delta,10.986448869300814,1
+2026-03-10,9,right,Time away,delta,-1.4402518115539522,1
+2026-03-11,9,right,Time away,delta,-5.968805310831298,1
+2026-03-12,9,right,Time away,delta,15.621347737464529,1
+2026-03-13,9,right,Time away,delta,2.465261152865183,1
+2026-03-16,9,right,Time away,delta,-7.037729651524501,1
+2026-03-17,9,right,Time away,delta,3.599139850489604,1
+2026-03-18,9,right,Time away,delta,19.602248259900705,1
+2026-03-19,9,right,Time away,delta,7.293403619894256,1
+2026-03-20,9,right,Time away,delta,3.847294205785528,1
+2026-03-23,9,right,Time away,delta,-5.5069586819677205,1
+2026-03-24,9,right,Time away,delta,1.2505668938409873,1
+2026-03-25,9,right,Time away,delta,-16.67848967125252,1
+2026-03-26,9,right,Time away,delta,1.77481374252188,1
+2026-03-27,9,right,Time away,delta,14.723660080007038,1
+2026-03-30,9,right,Time away,delta,-40.82988325721537,1
+2026-03-31,9,right,Time away,delta,-60.62435603042772,1
+2026-04-01,9,right,Time away,delta,-38.059026742291415,1
+2026-04-02,9,right,Time away,delta,-24.04917488083489,1
+2026-04-07,9,right,Time away,delta,-26.596727718823004,1
+2026-04-08,9,right,Time away,delta,-40.597861681557184,1
+2026-04-09,9,right,Time away,delta,-25.712272250058504,1
+2026-04-10,9,right,Time away,delta,-16.984149137489638,1
+2026-04-13,9,right,Time away,delta,5.231845828614539,1
+2026-04-14,9,right,Time away,delta,0.8284857095534475,1
+2026-04-15,9,right,Time away,delta,-5.509113577604721,1
+2026-04-16,9,right,Time away,delta,7.5981631043720705,1
+2026-04-17,9,right,Time away,delta,5.6580517014549825,1
+2026-04-20,9,right,Time away,delta,-10.995554488181362,1
+2026-04-21,9,right,Time away,delta,11.963516347226761,1
+2026-04-22,9,right,Time away,delta,3.583263930240182,1
+2026-04-23,9,right,Time away,delta,0.4840795402689973,1
+2026-04-24,9,right,Time away,delta,17.296209619541603,1
+2026-04-27,9,right,Time away,delta,-11.402536030003967,1
+2026-04-28,9,right,Time away,delta,13.397444460360067,1
+2026-04-29,9,right,Time away,delta,9.937952739551593,1
+2026-04-30,9,right,Time away,delta,10.115412164015368,1
+2026-05-01,9,right,Time away,delta,-17.800064676574443,1
+2026-05-05,9,right,Time away,delta,19.453891345977578,1
+2026-05-06,9,right,Time away,delta,3.826726502107369,1
+2026-05-07,9,right,Time away,delta,0.7847871377622494,1
+2026-05-08,9,right,Time away,delta,-4.660997215093675,1
+2026-05-11,9,right,Time away,delta,-35.99023075808172,1
+2026-05-12,9,right,Time away,delta,3.950639848575204,1
+2026-05-13,9,right,Time away,delta,-7.7616819265220895,1
+2026-05-14,9,right,Time away,delta,2.032410650637223,1
+2026-05-15,9,right,Time away,delta,5.7907948214622404,1
+2026-05-18,9,right,Time away,delta,-3.7931386478386724,1
+2026-05-19,9,right,Time away,delta,13.540444406674304,1
+2026-05-20,9,right,Time away,delta,5.381870968017843,1
+2026-05-21,9,right,Time away,delta,-0.00962154031923512,1
+2026-05-22,9,right,Time away,delta,11.521443698329465,1
+2026-05-26,9,right,Time away,delta,-33.5276575969932,1
+2026-05-27,9,right,Time away,delta,-20.326160633680878,1
+2026-05-28,9,right,Time away,delta,-30.284136359893743,1
+2026-05-29,9,right,Time away,delta,-41.334334898316534,1
+2026-06-01,9,right,Time away,delta,2.067680239314728,1
+2026-06-02,9,right,Time away,delta,9.397641402084387,1
+2026-06-03,9,right,Time away,delta,8.959121411344126,1
+2026-06-04,9,right,Time away,delta,-3.9377927112817757,1
+2026-06-05,9,right,Time away,delta,-7.9360365725836175,1
+2026-02-02,10,right,On-site shrinkage,delta,1.594208831987817,1
+2026-02-03,10,right,On-site shrinkage,delta,0.91551987386137,1
+2026-02-04,10,right,On-site shrinkage,delta,5.89232761139827,1
+2026-02-05,10,right,On-site shrinkage,delta,-1.3129314941410173,1
+2026-02-06,10,right,On-site shrinkage,delta,2.709956026632276,1
+2026-02-09,10,right,On-site shrinkage,delta,4.3119165686157,1
+2026-02-10,10,right,On-site shrinkage,delta,-6.193989849447572,1
+2026-02-11,10,right,On-site shrinkage,delta,4.307587713121086,1
+2026-02-12,10,right,On-site shrinkage,delta,2.1726749676398063,1
+2026-02-13,10,right,On-site shrinkage,delta,1.9384807225498815,1
+2026-02-16,10,right,On-site shrinkage,delta,1.2966973994499418,1
+2026-02-17,10,right,On-site shrinkage,delta,2.0172023976406934,1
+2026-02-18,10,right,On-site shrinkage,delta,-0.02552276009735732,1
+2026-02-19,10,right,On-site shrinkage,delta,2.314312646250932,1
+2026-02-20,10,right,On-site shrinkage,delta,5.053481156455985,1
+2026-02-23,10,right,On-site shrinkage,delta,1.2340524631439114,1
+2026-02-24,10,right,On-site shrinkage,delta,0.8508254311269086,1
+2026-02-25,10,right,On-site shrinkage,delta,1.151592346075833,1
+2026-02-26,10,right,On-site shrinkage,delta,-44.310552779550584,1
+2026-02-27,10,right,On-site shrinkage,delta,-2.9979504492151667,1
+2026-03-02,10,right,On-site shrinkage,delta,-0.9282875821696178,1
+2026-03-03,10,right,On-site shrinkage,delta,0.15331277298281928,1
+2026-03-04,10,right,On-site shrinkage,delta,-0.9333866372657872,1
+2026-03-05,10,right,On-site shrinkage,delta,4.479226445459349,1
+2026-03-06,10,right,On-site shrinkage,delta,3.4069664740114827,1
+2026-03-09,10,right,On-site shrinkage,delta,16.024864337059896,1
+2026-03-10,10,right,On-site shrinkage,delta,45.581406098349305,1
+2026-03-11,10,right,On-site shrinkage,delta,41.48648267140144,1
+2026-03-12,10,right,On-site shrinkage,delta,1.614858266354954,1
+2026-03-13,10,right,On-site shrinkage,delta,-37.44505488148809,1
+2026-03-16,10,right,On-site shrinkage,delta,-2.0202794917359514,1
+2026-03-17,10,right,On-site shrinkage,delta,1.8000072128316305,1
+2026-03-18,10,right,On-site shrinkage,delta,-5.294584596479431,1
+2026-03-19,10,right,On-site shrinkage,delta,-25.536642239759498,1
+2026-03-20,10,right,On-site shrinkage,delta,-0.6281142288702911,1
+2026-03-23,10,right,On-site shrinkage,delta,-1.09739323281742,1
+2026-03-24,10,right,On-site shrinkage,delta,0.06522273488560602,1
+2026-03-25,10,right,On-site shrinkage,delta,-1.303272208870859,1
+2026-03-26,10,right,On-site shrinkage,delta,0.18619206141660402,1
+2026-03-27,10,right,On-site shrinkage,delta,39.314362045213315,1
+2026-03-30,10,right,On-site shrinkage,delta,41.82459153178681,1
+2026-03-31,10,right,On-site shrinkage,delta,40.32362667446372,1
+2026-04-01,10,right,On-site shrinkage,delta,45.44308359737876,1
+2026-04-02,10,right,On-site shrinkage,delta,41.882330125499955,1
+2026-04-07,10,right,On-site shrinkage,delta,-0.1217302192282249,1
+2026-04-08,10,right,On-site shrinkage,delta,2.9295026862313525,1
+2026-04-09,10,right,On-site shrinkage,delta,5.862273671567585,1
+2026-04-10,10,right,On-site shrinkage,delta,-44.81580873150726,1
+2026-04-13,10,right,On-site shrinkage,delta,-2.498121378718132,1
+2026-04-14,10,right,On-site shrinkage,delta,-5.860550162168906,1
+2026-04-15,10,right,On-site shrinkage,delta,-6.181501996332358,1
+2026-04-16,10,right,On-site shrinkage,delta,-0.2789071655900532,1
+2026-04-17,10,right,On-site shrinkage,delta,-40.194822156823214,1
+2026-04-20,10,right,On-site shrinkage,delta,-1.2862506549122519,1
+2026-04-21,10,right,On-site shrinkage,delta,1.318527574426051,1
+2026-04-22,10,right,On-site shrinkage,delta,2.5525051061551753,1
+2026-04-23,10,right,On-site shrinkage,delta,0.2613422610604737,1
+2026-04-24,10,right,On-site shrinkage,delta,-12.170694861705826,1
+2026-04-27,10,right,On-site shrinkage,delta,-0.7850221210023266,1
+2026-04-28,10,right,On-site shrinkage,delta,-0.45240595008584067,1
+2026-04-29,10,right,On-site shrinkage,delta,-0.9232950746152573,1
+2026-04-30,10,right,On-site shrinkage,delta,-1.1863058598443108,1
+2026-05-01,10,right,On-site shrinkage,delta,-0.5344445629205246,1
+2026-05-05,10,right,On-site shrinkage,delta,-3.513319155646055,1
+2026-05-06,10,right,On-site shrinkage,delta,1.8893842870709578,1
+2026-05-07,10,right,On-site shrinkage,delta,1.294952060523091,1
+2026-05-08,10,right,On-site shrinkage,delta,-1.00624383135037,1
+2026-05-11,10,right,On-site shrinkage,delta,-5.352614195109478,1
+2026-05-12,10,right,On-site shrinkage,delta,41.608257588894894,1
+2026-05-13,10,right,On-site shrinkage,delta,17.29308602346155,1
+2026-05-14,10,right,On-site shrinkage,delta,35.45004680850389,1
+2026-05-15,10,right,On-site shrinkage,delta,-0.6958115860988433,1
+2026-05-18,10,right,On-site shrinkage,delta,-1.0623108256851947,1
+2026-05-19,10,right,On-site shrinkage,delta,1.5086606943067151,1
+2026-05-20,10,right,On-site shrinkage,delta,-3.9186614193105425,1
+2026-05-21,10,right,On-site shrinkage,delta,-4.226899695726154,1
+2026-05-22,10,right,On-site shrinkage,delta,-1.497526099377108,1
+2026-05-26,10,right,On-site shrinkage,delta,-0.027435497691355445,1
+2026-05-27,10,right,On-site shrinkage,delta,-0.010117931424927227,1
+2026-05-28,10,right,On-site shrinkage,delta,-0.1253519233102934,1
+2026-05-29,10,right,On-site shrinkage,delta,0.9727809758594135,1
+2026-06-01,10,right,On-site shrinkage,delta,-1.8534749400074293,1
+2026-06-02,10,right,On-site shrinkage,delta,8.024728991634612,1
+2026-06-03,10,right,On-site shrinkage,delta,-3.6836392211222697,1
+2026-06-04,10,right,On-site shrinkage,delta,-38.52727798824819,1
+2026-06-05,10,right,On-site shrinkage,delta,0.8893625901949891,1
+2026-02-02,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-03,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-04,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-05,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-06,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-09,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-10,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-11,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-12,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-13,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-16,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-17,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-18,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-19,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-20,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-23,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-24,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-25,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-26,11,right,Forecast capacity,total,441.99999999999994,0
+2026-02-27,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-02,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-03,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-04,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-05,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-06,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-09,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-10,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-11,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-12,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-13,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-16,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-17,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-18,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-19,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-20,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-23,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-24,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-25,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-26,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-27,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-30,11,right,Forecast capacity,total,441.99999999999994,0
+2026-03-31,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-01,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-02,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-07,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-08,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-09,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-10,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-13,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-14,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-15,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-16,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-17,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-20,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-21,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-22,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-23,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-24,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-27,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-28,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-29,11,right,Forecast capacity,total,441.99999999999994,0
+2026-04-30,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-01,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-05,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-06,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-07,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-08,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-11,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-12,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-13,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-14,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-15,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-18,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-19,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-20,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-21,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-22,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-26,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-27,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-28,11,right,Forecast capacity,total,441.99999999999994,0
+2026-05-29,11,right,Forecast capacity,total,441.99999999999994,0
+2026-06-01,11,right,Forecast capacity,total,441.99999999999994,0
+2026-06-02,11,right,Forecast capacity,total,441.99999999999994,0
+2026-06-03,11,right,Forecast capacity,total,441.99999999999994,0
+2026-06-04,11,right,Forecast capacity,total,441.99999999999994,0
+2026-06-05,11,right,Forecast capacity,total,441.99999999999994,0

@@ -1,0 +1,7 @@
+queue_id,service_forecast_line,financial_forecast_line
+INBOUND_QUOTE,Inbound quote,Inbound total
+INBOUND_SERVICING,Inbound servicing,Inbound total
+INBOUND_MANUAL,Inbound manual,Inbound total
+BO_SERVICING,BO servicing tasks,BO total
+BO_MANUAL,BO manual tasks,BO total
+OUTBOUND,Outbound plan,Outbound plan

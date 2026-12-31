@@ -1,0 +1,5 @@
+queue_id,area,unit,fte,target,task_hours,safe_level,sla_days,cases_per_fte_day
+INBOUND,Inbound calls,calls,100.0,80% in 30s,,,,
+OUTBOUND,Proactive outbound,contacts,10.0,,,,,28.414285714285715
+BO_SERVICING,Back office,cases,62.0,5 working days,0.25,1212.2,5.0,15.03
+BO_MANUAL,Back office,cases,84.0,5 working days,0.5,815.5,5.0,7.51

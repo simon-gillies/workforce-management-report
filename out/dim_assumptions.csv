@@ -1,0 +1,90 @@
+key,value,unit,source_tag,note
+seed,42,,assumed,Random seed so runs are repeatable
+window_start,2026-02-02,date,assumed,First Monday of the re-dated window (labelled re-mapped)
+reporting_start,2026-03-02,date,assumed,First 4 weeks are warm-up for the service forecast
+bank_holidays,"2026-04-03,2026-04-06,2026-05-04,2026-05-25",dates,assumed,"England and Wales bank holidays, centre closed"
+synthetic_weeks,18,weeks,assumed,Length of the fallback arrival profile
+open_time,08:00,hh:mm,recalled (approximate),Mon to Fri opening
+close_time,17:30,hh:mm,recalled (approximate),Mon to Fri closing
+saturday_open,False,bool,assumed,Saturday 8:00 to 12:00 recalled but off for v1
+interval_minutes,30,min,assumed,"Modelling grain, 15 or 30. Rolled up from 5-minute data"
+desks,200,desks,recalled (approximate),Approximate site scale
+phone_share,0.5,share,assumed,Share of desks on inbound phones
+outbound_fte,10,FTE,assumed,Proactive outbound team
+paid_hours_day,7.0,hours,recalled,"35 hour week, 7 paid hours a day"
+shift_span_hours,8.0,hours,recalled,Example shift 8:00 to 16:00
+lunch_minutes,60,min,recalled,Unpaid lunch
+shift_starts,"08:00,08:30,09:00,09:30",hh:mm,assumed,"Staggered starts, only 8 to 4 is recalled"
+lunch_offsets_hours,"3.0,3.5,4.0,4.5",hours after start,assumed,Each shift's lunches are spread evenly across these slots
+breaks_hours_day,1.0,hours,recalled,"Screen and comfort breaks, inside paid hours"
+training_hours_week,2.0,hours,placeholder,Planned training
+meetings_hours_week,1.0,hours,placeholder,Team meetings
+planned_away_share,0.1,share,placeholder,Annual leave and planned absence
+unplanned_away_share,0.04,share,placeholder,Sickness and unplanned absence
+briefing_hours,0.25,hours,recalled,15 minute huddle on event days
+target_sl,0.8,share,assumed,Default service level target
+target_sl_seconds,30,sec,assumed,Answer within 30 seconds
+tight_sl,0.95,share,recalled (approximate),"Tight scenario, about 95 percent"
+tight_sl_seconds,15,sec,recalled (approximate),Within about 15 seconds
+occupancy_floor,0.7,share,placeholder,Sustainability band floor
+occupancy_ceiling,0.85,share,placeholder,Sustainability band ceiling
+occupancy_event_allowance,0.05,share,placeholder,Extra headroom allowed on event days
+planning_occupancy,0.82,share,assumed,Occupancy used by the rule-of-thumb base staffing model
+aht_quote,300,sec,placeholder,Quote calls
+aht_servicing,370,sec,assumed,"Servicing, borrowed from a public Tableau example, not recalled"
+aht_manual,520,sec,placeholder,Manually administered
+mix_quote,0.3,share,placeholder,
+mix_servicing,0.55,share,placeholder,
+mix_manual,0.15,share,placeholder,
+task_prob_quote,0.1,prob,placeholder,Chance a call creates a back-office task
+task_prob_servicing,0.2,prob,placeholder,
+task_prob_manual,0.8,prob,placeholder,
+aht_noise_sd,0.04,share,assumed,Interval level AHT noise
+target_plan_occupancy,0.72,share,assumed,Calibrates call volume scale at planned availability
+financial_bias,0.03,share,placeholder,Long-range forecast bias
+financial_baseline_weeks,4,weeks,assumed,Long-range forecast uses the first weeks as its baseline
+service_lookback_weeks,4,weeks,assumed,"Short-range forecast uses same weekday, last 4 weeks"
+overtime_cap_share,0.05,share,placeholder,Maximum overtime as share of base hours
+overtime_take_up,0.8,share,placeholder,Share of forecast shortfall covered
+bo_task_hours_servicing,0.25,hours,placeholder,Average back-office handling time
+bo_task_hours_manual,0.5,hours,placeholder,
+bo_occupancy,0.85,share,assumed,Back-office utilisation
+bo_capacity_ratio,1.15,ratio,assumed,Capacity as a multiple of average incoming
+bo_sla_days,5,working days,placeholder,Task SLA
+bo_safe_days,1.5,days of work,assumed,Safe backlog level
+bo_same_day_share,0.4,share,assumed,Share of today's arrivals that can be closed today
+bo_oldest_first_share,0.8,share,assumed,"Share of closures taken oldest first, the rest newest first"
+bo_sla_clock_start,next working day after receipt,,recalled,Day 1 of the SLA is the working day after receipt
+bo_same_day_counts_as_day1,True,bool,recalled,"Work completed on the day of receipt counts as day 1, within SLA"
+bo_handling_same_all_channels,True,bool,assumed,"Handling time depends on queue, not channel"
+post_process,"outsourced scan and index, linked to policy or client",,recalled,Viewable on the system once indexed
+post_lag_working_days,1,working days,recalled,"Indexed today, batch uploaded overnight, in the queue at start of next working day"
+post_daily_items,300,items,placeholder,Post received per working day
+post_monday_factor,1.3,x,placeholder,Heavier post after the weekend
+post_share_servicing,0.6,share,placeholder,Rest goes to manual admin
+post_mailer_return_lag_days,7,working days,placeholder,Returned forms after a mailer
+post_mailer_return_size,0.6,share,placeholder,Uplift on post at the peak of the return wave
+supplier_delay_receipt_date,2026-04-21,date,assumed,One batch held by the scanning supplier for an extra day
+supplier_delay_days,1,working days,assumed,
+sla_from_original_receipt,True,bool,assumed,A held batch keeps its original receipt date for SLA
+online_daily_items,200,items,placeholder,Online requests per working day
+online_nonworking_day_factor,0.4,x,placeholder,"Weekend and bank holiday volume vs a working day, lands next working day"
+online_share_servicing,0.8,share,placeholder,Rest goes to manual admin
+online_outage_size,0.5,x,placeholder,Online uplift relative to the unplanned event's call uplift
+outbound_aht,420,sec,placeholder,
+outbound_occupancy,0.75,share,assumed,
+outbound_deferrable_share,0.5,share,assumed,Share of outbound hours that can be loaned
+loan_from,OUTBOUND,queue,assumed,Illustrative decision
+loan_to,BO_MANUAL,queue,assumed,
+loan_fte,5.0,FTE,assumed,Within outbound deferrable cap (10 FTE x 50%)
+loan_start_offset_days,3,working days,assumed,After the unplanned event starts
+loan_days,15,working days,assumed,
+scale_factor_to_site,1.6918,x,derived,bank_calls counts scaled to site size
+target_calls_per_day,3084.0,calls,derived,"From phone FTE, planned availability and target occupancy"
+planned_onsite_shrink_share,0.2286,share,derived,"Breaks, training, meetings"
+planned_away_total_share,0.14,share,derived,Planned and unplanned away
+planned_availability,0.6314,share,derived,
+bo_fte_servicing,62.0,FTE,derived,Sized from capacity ratio
+bo_fte_manual,84.0,FTE,derived,
+fte_total_modelled,256.0,FTE,derived,Compare with desks
+one_and_done_share_expected,0.74,share,derived,From placeholders

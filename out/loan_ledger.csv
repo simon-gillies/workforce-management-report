@@ -1,0 +1,2 @@
+loan_id,from_queue,to_queue,fte,start_date,end_date,reason,source_tag
+L1,OUTBOUND,BO_MANUAL,5.0,2026-05-15,2026-06-05,Clear manual-admin backlog after unplanned outage,assumed

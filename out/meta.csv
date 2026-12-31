@@ -1,0 +1,2 @@
+arrival_source,extract_through,dates_remapped,footer_text,interval_minutes,refresh
+synthetic_fallback,2026-06-05,1,"synthetic assumptions and synthetic arrivals (bank_calls not loaded), static extract to 2026-06-05",30,manual

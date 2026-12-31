@@ -1,0 +1,4 @@
+event_id,name,type,date,shape,lead_days,tail_days,half_life,vol,aht,task_servicing,task_manual,mix_to,mix_amount,known_financial,known_service,briefing_offset,tag
+E1,Tax year end,seasonal,2026-04-02,ramp,10,1,0,0.25,0.03,0.2,0.3,servicing,0.03,1,1,-10,"recalled event type, placeholder sizes"
+E2,Fund rationalisation mailer,planned_mailer,2026-03-09,decay,0,14,3,0.3,0.1,0.6,0.1,servicing,0.1,0,1,0,"recalled event type, placeholder sizes"
+E3,Unplanned system outage,unplanned,2026-05-12,decay,0,10,2,0.35,0.08,0.2,1.4,manual,0.05,0,0,1,assumed
